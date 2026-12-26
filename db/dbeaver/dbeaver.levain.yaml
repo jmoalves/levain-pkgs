@@ -1,11 +1,11 @@
-version: 26.3.0
+version: 26.3.1
 
 dependencies:
 
 downloadUrl: https://github.com/dbeaver/dbeaver/releases/download/${version}
 
 cmd.install:
-    - extract --strip ${downloadUrl}/dbeaver-ce-26.3.0-windows-x86_64.zip ${baseDir}
+    - extract --strip ${downloadUrl}/dbeaver-ce-26.3.1-windows-x86_64.zip ${baseDir}
     - addToStartMenu ${baseDir}/dbeaver.exe
     - addPath --permanent ${baseDir}
 
